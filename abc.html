@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- 1. Navigation Bar -->
+    <nav class="flex justify-between items-center bg-white px-8 py-4 shadow-md">
+        <h2 class="text-2xl font-bold text-blue-600">FlexiLearn</h2>
+        <div class="flex gap-8 font-medium">
+            <a href="#" class="hover:text-blue-600">Home</a>
+            <a href="#" class="hover:text-blue-600">Courses</a>
+            <a href="#" class="hover:text-blue-600">About</a>
+            <a href="#" class="hover:text-blue-600">Contact</a>
+        </div>
+        <button class="bg-blue-600 text-white px-5 py-2 rounded-full font-bold hover:bg-blue-700">Get Started</button>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section class="flex justify-between items-center px-10 py-16 max-w-6xl mx-auto gap-10">
+        <div class="flex-1">
+            <p class="text-blue-600 font-bold tracking-widest">LEARN • BUILD • GROW</p>
+            <h1 class="text-5xl font-bold leading-tight mt-3">Build Your Future<br>With Web Development</h1>
+            <p class="text-gray-600 text-lg mt-4">Learn HTML, CSS and Flexbox by creating real projects.</p>
+            <div class="flex gap-4 mt-6">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-full font-bold">Start Learning</button>
+                <button class="bg-white border-2 border-gray-300 px-6 py-3 rounded-full font-bold">Explore Courses</button>
+            </div>
+        </div>
+        <div class="flex-1">
+            <div class="bg-gray-900 text-white p-6 rounded-2xl shadow-xl">
+                <div class="flex gap-2 mb-4">
+                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                </div>
+                <p class="text-gray-400 text-sm">&lt;div class="flex"&gt;</p>
+                <p class="text-green-400 mt-2">Your next project starts here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Product Cards -->
+    <section class="text-center py-12 px-6">
+        <h2 class="text-3xl font-bold">Choose Our Courses</h2>
+        <p class="text-gray-600 mt-2">Explore Our Courses and Start building today.</p>
+
+        <div class="flex justify-center gap-6 mt-8 flex-wrap">
+            <!-- Card 1 -->
+            <div class="bg-white w-[300px] rounded-2xl shadow-md overflow-hidden text-left">
+                <div class="bg-orange-500 text-white text-2xl font-bold text-center py-10">HTML</div>
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">HTML Fundamentals</h3>
+                    <p class="text-gray-600 mt-2">Learn the structure of every website.</p>
+                    <span class="inline-block bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full mt-4">Beginner</span>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white w-[300px] rounded-2xl shadow-md overflow-hidden text-left">
+                <div class="bg-blue-500 text-white text-2xl font-bold text-center py-10">CSS</div>
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">CSS Styling</h3>
+                    <p class="text-gray-600 mt-2">Make your web pages beautiful.</p>
+                    <span class="inline-block bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full mt-4">Beginner</span>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white w-[300px] rounded-2xl shadow-md overflow-hidden text-left">
+                <div class="bg-purple-500 text-white text-2xl font-bold text-center py-10">FLEX</div>
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Flexbox Layouts</h3>
+                    <p class="text-gray-600 mt-2">Create flexible, responsive layouts.</p>
+                    <span class="inline-block bg-yellow-100 text-yellow-700 text-sm px-3 py-1 rounded-full mt-4">Intermediate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Features Section -->
+    <section class="text-center py-12 px-6 bg-white">
+        <h2 class="text-3xl font-bold">Why Learn With Us?</h2>
+        <div class="flex justify-center gap-6 mt-8 flex-wrap">
+            <div class="w-[280px] bg-gray-50 p-6 rounded-2xl shadow-sm">
+                <h3 class="font-bold text-lg">Practical Projects</h3>
+                <p class="text-gray-600 mt-2">Learn by building real layouts.</p>
+            </div>
+            <div class="w-[280px] bg-gray-50 p-6 rounded-2xl shadow-sm">
+                <h3 class="font-bold text-lg">Beginner Friendly</h3>
+                <p class="text-gray-600 mt-2">Step-by-step learning for every learner.</p>
+            </div>
+            <div class="w-[280px] bg-gray-50 p-6 rounded-2xl shadow-sm">
+                <h3 class="font-bold text-lg">Responsive Design</h3>
+                <p class="text-gray-600 mt-2">Design for mobile and desktop.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer -->
+    <footer class="bg-gray-900 text-white text-center py-10">
+        <h2 class="text-2xl font-bold">FlexiLearn</h2>
+        <p class="text-gray-400 mt-1">Learn today, Build Tomorrow.</p>
+        <div class="flex justify-center gap-6 mt-5">
+            <a href="#" class="hover:text-blue-400">Home</a>
+            <a href="#" class="hover:text-blue-400">Courses</a>
+            <a href="#" class="hover:text-blue-400">Contact</a>
+            <a href="#" class="hover:text-blue-400">Privacy</a>
+        </div>
+        <p class="text-gray-500 text-sm mt-6">© 2026 FlexiLearn. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
